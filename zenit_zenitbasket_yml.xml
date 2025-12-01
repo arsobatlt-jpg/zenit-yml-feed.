@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2025-12-01 12:00">
+  <shop>
+    <name>Академия баскетбола Зенит</name>
+    <company>ZenitBasket Gatchina</company>
+    <url>https://gatchina.zenitbasket.school</url>
+
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+
+    <categories>
+      <category id="1">Пробные занятия</category>
+      <category id="2">Абонементы</category>
+      <category id="3">Индивидуальные тренировки</category>
+      <category id="4">Детские тренировки</category>
+      <category id="5">Интенсивы и подготовка</category>
+      <category id="6">Спецпрограммы</category>
+    </categories>
+
+    <offers>
+
+      <offer id="101" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=101</url>
+        <price>0</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Пробная тренировка в Академии «Зенит» — бесплатно</name>
+        <description>Полноценная пробная тренировка для детей 5–17 лет. Оценка уровня, знакомство с тренером, подбор группы.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/101.jpg</picture>
+      </offer>
+
+      <offer id="102" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=102</url>
+        <price>3500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Абонемент на 8 тренировок</name>
+        <description>Абонемент на месяц занятий для детей от 5 до 17 лет. Подбор группы по возрасту и уровню подготовки.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/102.jpg</picture>
+      </offer>
+
+      <offer id="103" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=103</url>
+        <price>1500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Индивидуальная тренировка по баскетболу</name>
+        <description>Персональная работа над техникой: броски, дриблинг, координация, физическая подготовка.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/103.jpg</picture>
+      </offer>
+
+      <offer id="104" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=104</url>
+        <price>3500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <name>Тренировки по баскетболу для детей 5–7 лет</name>
+        <description>Программа для младших детей: развитие моторики, координации и базовых навыков баскетбола.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/104.jpg</picture>
+      </offer>
+
+      <offer id="105" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=105</url>
+        <price>3500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <name>Групповые тренировки для детей 8–12 лет</name>
+        <description>Развитие техники, физической подготовки и командного взаимодействия.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/105.jpg</picture>
+      </offer>
+
+      <offer id="106" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=106</url>
+        <price>3500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <name>Баскетбольные тренировки для подростков 13–17 лет</name>
+        <description>Углублённая спортивная программа для подростков: техника, тактика, физподготовка.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/106.jpg</picture>
+      </offer>
+
+      <offer id="107" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=107</url>
+        <price>1800</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <name>Подготовка детей к баскетбольным соревнованиям</name>
+        <description>Интенсивная подготовка перед школьными и городскими соревнованиями.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/107.jpg</picture>
+      </offer>
+
+      <offer id="108" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=108</url>
+        <price>4500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Тренировки в мини-группах до 6 детей</name>
+        <description>Максимальное внимание тренера, акцент на технике и индивидуальном прогрессе.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/108.jpg</picture>
+      </offer>
+
+      <offer id="109" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=109</url>
+        <price>1000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <name>Баскетбольный интенсив выходного дня</name>
+        <description>Ускоренное развитие навыков: броски, дриблинг, ОФП, мини-игры.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/109.jpg</picture>
+      </offer>
+
+      <offer id="110" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=110</url>
+        <price>0</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>5</categoryId>
+        <name>Летний спортивный лагерь по баскетболу</name>
+        <description>Предварительная запись в летний лагерь. Тренировки, игры, физподготовка.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/110.jpg</picture>
+      </offer>
+
+      <offer id="111" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=111</url>
+        <price>500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <name>Разовая тренировка по баскетболу</name>
+        <description>Полноценная групповая тренировка без покупки абонемента.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/111.jpg</picture>
+      </offer>
+
+      <offer id="112" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=112</url>
+        <price>0</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <name>Набор детей в команду Академии «Зенит»</name>
+        <description>Тестовая тренировка в команду. Оценка техники и мотивации.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/112.jpg</picture>
+      </offer>
+
+      <offer id="113" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=113</url>
+        <price>3000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <name>Общая физическая подготовка детей</name>
+        <description>Развитие выносливости, силы, координации и скорости.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/113.jpg</picture>
+      </offer>
+
+      <offer id="114" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=114</url>
+        <price>3000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <name>Программа развития координации (5–8 лет)</name>
+        <description>Игровое развитие моторики, реакции, внимания.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/114.jpg</picture>
+      </offer>
+
+      <offer id="115" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=115</url>
+        <price>3500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <name>Проведение спортивного праздника / Дня рождения</name>
+        <description>Мини-игры, эстафеты и спортивный праздник в формате баскетбола.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/115.jpg</picture>
+      </offer>
+
+      <offer id="116" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=116</url>
+        <price>1200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Видеоанализ техники ребёнка</name>
+        <description>Разбор техники ребёнка на видео с рекомендациями тренера.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/116.jpg</picture>
+      </offer>
+
+      <offer id="117" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=117</url>
+        <price>1200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <name>Специализированная тренировка по броскам</name>
+        <description>Отработка бросков: техника, тайминг, стабильность.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/117.jpg</picture>
+      </offer>
+
+      <offer id="118" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=118</url>
+        <price>9000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Абонемент на 3 месяца тренировок</name>
+        <description>Подписка на 3 месяца со скидкой. Стабильное развитие и экономия.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/118.jpg</picture>
+      </offer>
+
+      <offer id="119" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=119</url>
+        <price>1000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <name>Семейная тренировка «Родитель + ребёнок»</name>
+        <description>Весёлая тренировка для укрепления связи и совместного спорта.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/119.jpg</picture>
+      </offer>
+
+      <offer id="120" available="true">
+        <url>https://gatchina.zenitbasket.school/?product_id=120</url>
+        <price>800</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <name>Диагностика уровня подготовки ребёнка</name>
+        <description>Проверка координации, скорости, реакции и техники для выбора группы.</description>
+        <picture>https://gatchina.zenitbasket.school/yml/120.jpg</picture>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
